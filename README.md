@@ -15,4 +15,4 @@ pip install -r requirements.txt
 ```
 Each task folder has its own README with run instructions.
 
-**Author:** YOUR NAME
+**Author:** Aryan Halani
